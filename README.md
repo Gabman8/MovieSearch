@@ -2,8 +2,6 @@
 
 A sleek, responsive movie discovery application built with **React** and **Vite**. Browse your favorite films, explore new releases, and find the perfect movie for your next night in!
 
-![MovieSearch Banner](https://via.placeholder.com/800x200?text=MovieSearch+Project+Preview)
-
 ## ✨ Features
 
 - **Instant Search:** Find movies in real-time as you type.
